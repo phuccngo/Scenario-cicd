@@ -106,6 +106,17 @@ jobs:
             --cov=send_errors \
             --cov=service_scenario_matcher \
             --cov=send_dispatch \
+            --cov=triggers \
+            --cov=ai_optimizer.scorer \
+            --cov=ai_optimizer.llm_template_picker \
+            --cov=auto_scheduler.dispatcher \
+            --cov=authenticate \
+            --cov=api_key_management \
+            --cov=event_bus \
+            --cov=channel_template_manager \
+            --cov=db_log \
+            --cov=engine \
+            --cov=util \
             --cov-report=term-missing \
             --cov-report=xml:coverage.xml \
             --cov-fail-under=80
